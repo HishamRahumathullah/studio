@@ -6,7 +6,6 @@ import Image from "next/image";
 import { getAITravelTips } from "@/app/actions";
 import { getPlaceholderImage } from "@/lib/placeholder-images";
 import { useToast } from "@/hooks/use-toast";
-import { cn } from "@/lib/utils";
 
 import { MapPin, X, Loader2, Search } from "lucide-react";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";
@@ -64,7 +63,7 @@ export function FeaturesSection() {
       </div>
 
       <div className="container mx-auto mt-16 px-6">
-        <div className="relative aspect-square w-full max-w-7xl mx-auto rounded-lg shadow-2xl overflow-hidden">
+        <div className="relative aspect-[4/3] w-full max-w-7xl mx-auto rounded-lg shadow-2xl overflow-hidden">
           {mapImage && (
             <button onClick={() => setMapModalOpen(true)} className="w-full h-full">
                 <Image
@@ -72,7 +71,7 @@ export function FeaturesSection() {
                 alt={mapImage.description}
                 data-ai-hint={mapImage.imageHint}
                 fill
-                className="object-contain"
+                className="object-cover"
                 />
             </button>
           )}
@@ -97,13 +96,15 @@ export function FeaturesSection() {
             ))}
           </TooltipProvider>
            <Button
-            onClick={() => setMapModalOpen(true)}
+            asChild
             variant="secondary"
             className="absolute bottom-4 right-4"
             aria-label="View larger map"
           >
-            <Search className="mr-2 h-4 w-4" />
-            View Map
+            <a href="https://www.google.com/maps/place/Sri+Lanka/@7.857685,80.70625,7z/data=!3m1!4b1!4m6!3m5!1s0x3ae2593cf65a1e9d:0xe13da4b400e2d38c!8m2!3d7.873054!4d80.771797!16zL20vMDZtXzU?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
+              <Search className="mr-2 h-4 w-4" />
+              View Map
+            </a>
           </Button>
         </div>
       </div>
@@ -144,4 +145,3 @@ export function FeaturesSection() {
     </AnimatedSection>
   );
 }
-
