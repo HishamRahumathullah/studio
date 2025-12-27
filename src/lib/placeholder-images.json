@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-1",
-      "description": "A beautiful travel landscape with a hot air balloon.",
-      "imageUrl": "https://images.unsplash.com/photo-1500835556837-99ac94a94552?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0cmF2ZWx8ZW58MHx8fHwxNzY2ODMzMjM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "travel landscape"
+      "description": "A tropical beach with a boat.",
+      "imageUrl": "https://content.api.news/v3/images/bin/faaae6129f9b1c125faee88e0a299d5b?width=1024",
+      "imageHint": "beach boat"
     },
     {
       "id": "hero-2",
