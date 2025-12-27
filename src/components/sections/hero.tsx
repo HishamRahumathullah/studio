@@ -1,23 +1,59 @@
+"use client"
+
+import React from "react";
 import Image from "next/image";
+import Autoplay from "embla-carousel-autoplay";
 import { Button } from "@/components/ui/button";
 import { getPlaceholderImage } from "@/lib/placeholder-images";
 import { AnimatedSection } from "../ui/animated-section";
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+} from "@/components/ui/carousel";
 
 export function HeroSection() {
-  const heroImage = getPlaceholderImage("hero-background");
+  const heroImages = [
+    getPlaceholderImage("hero-1"),
+    getPlaceholderImage("hero-2"),
+    getPlaceholderImage("hero-3"),
+    getPlaceholderImage("hero-4"),
+    getPlaceholderImage("hero-5"),
+  ].filter(Boolean);
+
+  const plugin = React.useRef(
+    Autoplay({ delay: 10000, stopOnInteraction: true })
+  );
 
   return (
     <AnimatedSection as="div" id="home" className="relative h-[80dvh] min-h-[500px] md:h-screen">
-      {heroImage && (
-        <Image
-          src={heroImage.imageUrl}
-          alt={heroImage.description}
-          data-ai-hint={heroImage.imageHint}
-          fill
-          className="object-cover"
-          priority
-        />
-      )}
+      <Carousel
+        plugins={[plugin.current]}
+        className="w-full h-full"
+        onMouseEnter={plugin.current.stop}
+        onMouseLeave={plugin.current.reset}
+        opts={{
+          loop: true,
+        }}
+      >
+        <CarouselContent>
+          {heroImages.map((image, index) => (
+            image && (
+            <CarouselItem key={index}>
+              <Image
+                src={image.imageUrl}
+                alt={image.description}
+                data-ai-hint={image.imageHint}
+                fill
+                className="object-cover"
+                priority={index === 0}
+              />
+            </CarouselItem>
+            )
+          ))}
+        </CarouselContent>
+      </Carousel>
+
       <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-background/20 to-transparent" />
       <div className="relative z-10 flex h-full items-center justify-center text-center">
         <div className="container px-6">
