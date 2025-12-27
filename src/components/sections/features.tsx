@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from "react";
@@ -7,22 +8,24 @@ import { getPlaceholderImage } from "@/lib/placeholder-images";
 import { useToast } from "@/hooks/use-toast";
 import { cn } from "@/lib/utils";
 
-import { MapPin, X, Loader2 } from "lucide-react";
+import { MapPin, X, Loader2, Search } from "lucide-react";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 import { Tooltip, TooltipProvider, TooltipTrigger, TooltipContent } from "@/components/ui/tooltip";
 import { AnimatedSection } from "../ui/animated-section";
+import { Button } from "@/components/ui/button";
 
 const destinations = [
-  { id: "colombo", name: "Colombo", top: "76%", left: "10%" },
-  { id: "kandy", name: "Kandy", top: "67%", left: "46%" },
-  { id: "galle", name: "Galle", top: "93%", left: "37%" },
-  { id: "nuwara-eliya", name: "Nuwara Eliya", top: "72%", left: "56%" },
-  { id: "sigiriya", name: "Sigiriya", top: "49%", left: "51%" },
-  { id: "ella", name: "Ella", top: "75%", left: "67%" },
-];
+    { id: "colombo", name: "Colombo", top: "85%", left: "15%" },
+    { id: "kandy", name: "Kandy", top: "50%", left: "45%" },
+    { id: "galle", name: "Galle", top: "93%", left: "28%" },
+    { id: "nuwara-eliya", name: "Nuwara Eliya", top: "62%", left: "58%" },
+    { id: "sigiriya", name: "Sigiriya", top: "35%", left: "55%" },
+    { id: "ella", name: "Ella", top: "68%", left: "70%" },
+  ];
 
 export function FeaturesSection() {
   const [selectedDestination, setSelectedDestination] = useState<string | null>(null);
+  const [isMapModalOpen, setMapModalOpen] = useState(false);
   const [travelTips, setTravelTips] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
   const { toast } = useToast();
@@ -61,17 +64,19 @@ export function FeaturesSection() {
       </div>
 
       <div className="container mx-auto mt-16 px-6">
-        <div className="relative aspect-video w-full max-w-5xl mx-auto rounded-lg shadow-2xl overflow-hidden">
+        <div className="relative aspect-square w-full max-w-7xl mx-auto rounded-lg shadow-2xl overflow-hidden">
           {mapImage && (
-            <Image
-              src={mapImage.imageUrl}
-              alt={mapImage.description}
-              data-ai-hint={mapImage.imageHint}
-              fill
-              className="object-cover"
-            />
+            <button onClick={() => setMapModalOpen(true)} className="w-full h-full">
+                <Image
+                src={mapImage.imageUrl}
+                alt={mapImage.description}
+                data-ai-hint={mapImage.imageHint}
+                fill
+                className="object-contain"
+                />
+            </button>
           )}
-          <div className="absolute inset-0 bg-primary/10" />
+          <div className="absolute inset-0 bg-primary/10 pointer-events-none" />
           <TooltipProvider>
             {destinations.map((dest) => (
               <Tooltip key={dest.id}>
@@ -91,6 +96,15 @@ export function FeaturesSection() {
               </Tooltip>
             ))}
           </TooltipProvider>
+           <Button
+            onClick={() => setMapModalOpen(true)}
+            variant="secondary"
+            className="absolute bottom-4 right-4"
+            aria-label="View larger map"
+          >
+            <Search className="mr-2 h-4 w-4" />
+            View Map
+          </Button>
         </div>
       </div>
 
@@ -114,6 +128,20 @@ export function FeaturesSection() {
           </div>
         </DialogContent>
       </Dialog>
+      
+      <Dialog open={isMapModalOpen} onOpenChange={setMapModalOpen}>
+        <DialogContent className="max-w-7xl h-[90vh]">
+          {mapImage && (
+            <Image
+              src={mapImage.imageUrl}
+              alt={mapImage.description}
+              fill
+              className="object-contain"
+            />
+          )}
+        </DialogContent>
+      </Dialog>
     </AnimatedSection>
   );
 }
+
