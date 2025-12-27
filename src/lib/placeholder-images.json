@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero-background",
-      "description": "A beautiful map of Sri Lanka to be used as a hero background.",
-      "imageUrl": "https://besttimetovisitsrilanka.com/wp-content/uploads/2021/02/large-detailed-tourist-map-of-sri-lanka.jpg",
-      "imageHint": "Sri Lanka map"
+      "description": "A beautiful travel landscape to be used as a hero background.",
+      "imageUrl": "https://images.unsplash.com/photo-1645705250941-0af036402d56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0cmF2ZWwlMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzY2NzI4ODU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "travel landscape"
     },
     {
       "id": "sri-lanka-map",
