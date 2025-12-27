@@ -5,6 +5,7 @@ import { FeaturesSection } from "@/components/sections/features";
 import { AiPlannerSection } from "@/components/sections/ai-planner";
 import { AboutSection } from "@/components/sections/about";
 import { DownloadAppSection } from "@/components/sections/download-app";
+import { ContactSection } from "@/components/sections/contact";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
         <FeaturesSection />
         <AiPlannerSection />
         <AboutSection />
+        <ContactSection />
         <DownloadAppSection />
       </main>
       <Footer />

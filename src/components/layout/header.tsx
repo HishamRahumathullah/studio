@@ -13,6 +13,7 @@ const navItems = [
   { name: "Destinations", href: "#features" },
   { name: "AI Trip Planner", href: "#planner" },
   { name: "About Us", href: "#about" },
+  { name: "Contact", href: "#contact" },
 ];
 
 export function Header() {

@@ -7,10 +7,10 @@
       "imageHint": "travel landscape"
     },
     {
-      "id": "world-map",
-      "description": "A stylized world map for the features section background.",
-      "imageUrl": "https://images.unsplash.com/photo-1524661135-423995f22d0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b3JsZCUyMG1hcHxlbnwwfHx8fDE3NjY3ODI2Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "world map"
+      "id": "sri-lanka-map",
+      "description": "A stylized map of Sri Lanka for the features section background.",
+      "imageUrl": "https://images.unsplash.com/photo-1744290754862-da5224bd7b3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxTcmklMjBMYW5rYSUyMG1hcHxlbnwwfHx8fDE3NjY4MzMxMjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Sri Lanka map"
     },
     {
       "id": "feature-personalized",

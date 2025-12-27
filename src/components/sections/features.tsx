@@ -9,16 +9,16 @@ import { cn } from "@/lib/utils";
 
 import { MapPin, X, Loader2 } from "lucide-react";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription } from "@/components/ui/dialog";
-import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
+import { Tooltip, TooltipProvider, TooltipTrigger, TooltipContent } from "@/components/ui/tooltip";
 import { AnimatedSection } from "../ui/animated-section";
 
 const destinations = [
-  { id: "paris", name: "Paris", top: "35%", left: "49%" },
-  { id: "tokyo", name: "Tokyo", top: "42%", left: "83%" },
-  { id: "new-york", name: "New York", top: "39%", left: "24%" },
-  { id: "cairo", name: "Cairo", top: "45%", left: "54%" },
-  { id: "sydney", name: "Sydney", top: "78%", left: "88%" },
-  { id: "rio", name: "Rio de Janeiro", top: "72%", left: "34%" },
+  { id: "colombo", name: "Colombo", top: "42%", left: "25%" },
+  { id: "kandy", name: "Kandy", top: "35%", left: "45%" },
+  { id: "galle", name: "Galle", top: "65%", left: "35%" },
+  { id: "nuwara-eliya", name: "Nuwara Eliya", top: "45%", left: "55%" },
+  { id: "sigiriya", name: "Sigiriya", top: "20%", left: "50%" },
+  { id: "ella", name: "Ella", top: "55%", left: "65%" },
 ];
 
 export function FeaturesSection() {
@@ -26,7 +26,7 @@ export function FeaturesSection() {
   const [travelTips, setTravelTips] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
   const { toast } = useToast();
-  const mapImage = getPlaceholderImage("world-map");
+  const mapImage = getPlaceholderImage("sri-lanka-map");
 
   const handlePinClick = async (destinationName: string) => {
     setSelectedDestination(destinationName);
@@ -52,7 +52,7 @@ export function FeaturesSection() {
     <AnimatedSection id="features" className="py-20 md:py-32">
       <div className="container mx-auto px-6 text-center">
         <h2 className="text-3xl font-bold tracking-tight text-foreground md:text-5xl font-headline">
-          Explore the World with AI
+          Explore Sri Lanka with AI
         </h2>
         <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
           Click on a destination to get instant, AI-powered travel tips and insights.
@@ -61,17 +61,17 @@ export function FeaturesSection() {
       </div>
 
       <div className="container mx-auto mt-16 px-6">
-        <div className="relative aspect-[3/2] w-full max-w-5xl mx-auto rounded-lg shadow-2xl overflow-hidden">
+        <div className="relative aspect-[4/3] w-full max-w-3xl mx-auto rounded-lg shadow-2xl overflow-hidden">
           {mapImage && (
             <Image
               src={mapImage.imageUrl}
               alt={mapImage.description}
               data-ai-hint={mapImage.imageHint}
               fill
-              className="object-cover"
+              className="object-contain"
             />
           )}
-          <div className="absolute inset-0 bg-primary/20" />
+          <div className="absolute inset-0 bg-primary/10" />
           <TooltipProvider>
             {destinations.map((dest) => (
               <Tooltip key={dest.id}>
