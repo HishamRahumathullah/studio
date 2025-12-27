@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A beautiful travel landscape to be used as a hero background.",
+      "imageUrl": "https://images.unsplash.com/photo-1645705250941-0af036402d56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0cmF2ZWwlMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzY2NzI4ODU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "travel landscape"
+    },
+    {
+      "id": "world-map",
+      "description": "A stylized world map for the features section background.",
+      "imageUrl": "https://images.unsplash.com/photo-1524661135-423995f22d0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b3JsZCUyMG1hcHxlbnwwfHx8fDE3NjY3ODI2Njl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "world map"
+    },
+    {
+      "id": "feature-personalized",
+      "description": "An image representing personalized itineraries.",
+      "imageUrl": "https://images.unsplash.com/photo-1648912024151-7bdb206b0547?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqb3VybmFsJTIwbWFwfGVufDB8fHx8MTc2NjgzMjg3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "journal map"
+    },
+    {
+      "id": "feature-budgeting",
+      "description": "An image representing smart budgeting.",
+      "imageUrl": "https://images.unsplash.com/photo-1759375489572-09dd10122db7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb2lucyUyMHNhdmluZ3N8ZW58MHx8fHwxNzY2ODMyODgwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coins savings"
+    },
+    {
+      "id": "feature-gems",
+      "description": "An image representing hidden travel gems.",
+      "imageUrl": "https://images.unsplash.com/photo-1730242683700-236f9ab5d5ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxoaWRkZW4lMjBwYXRofGVufDB8fHx8MTc2NjgzMjg3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hidden path"
+    }
+  ]
 }
