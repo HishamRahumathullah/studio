@@ -61,14 +61,14 @@ export function FeaturesSection() {
       </div>
 
       <div className="container mx-auto mt-16 px-6">
-        <div className="relative aspect-[4/3] w-full max-w-3xl mx-auto rounded-lg shadow-2xl overflow-hidden">
+        <div className="relative aspect-video w-full max-w-5xl mx-auto rounded-lg shadow-2xl overflow-hidden">
           {mapImage && (
             <Image
               src={mapImage.imageUrl}
               alt={mapImage.description}
               data-ai-hint={mapImage.imageHint}
               fill
-              className="object-contain"
+              className="object-cover"
             />
           )}
           <div className="absolute inset-0 bg-primary/10" />
