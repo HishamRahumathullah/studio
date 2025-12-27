@@ -13,12 +13,12 @@ import { Tooltip, TooltipProvider, TooltipTrigger, TooltipContent } from "@/comp
 import { AnimatedSection } from "../ui/animated-section";
 
 const destinations = [
-  { id: "colombo", name: "Colombo", top: "42%", left: "25%" },
-  { id: "kandy", name: "Kandy", top: "35%", left: "45%" },
-  { id: "galle", name: "Galle", top: "65%", left: "35%" },
-  { id: "nuwara-eliya", name: "Nuwara Eliya", top: "45%", left: "55%" },
-  { id: "sigiriya", name: "Sigiriya", top: "20%", left: "50%" },
-  { id: "ella", name: "Ella", top: "55%", left: "65%" },
+  { id: "colombo", name: "Colombo", top: "76%", left: "10%" },
+  { id: "kandy", name: "Kandy", top: "67%", left: "46%" },
+  { id: "galle", name: "Galle", top: "93%", left: "37%" },
+  { id: "nuwara-eliya", name: "Nuwara Eliya", top: "72%", left: "56%" },
+  { id: "sigiriya", name: "Sigiriya", top: "49%", left: "51%" },
+  { id: "ella", name: "Ella", top: "75%", left: "67%" },
 ];
 
 export function FeaturesSection() {
