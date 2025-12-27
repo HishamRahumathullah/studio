@@ -2,13 +2,13 @@
   "placeholderImages": [
     {
       "id": "hero-background",
-      "description": "A beautiful travel landscape to be used as a hero background.",
-      "imageUrl": "https://images.unsplash.com/photo-1645705250941-0af036402d56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0cmF2ZWwlMjBsYW5kc2NhcGV8ZW58MHx8fHwxNzY2NzI4ODU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "travel landscape"
+      "description": "A beautiful map of Sri Lanka to be used as a hero background.",
+      "imageUrl": "https://images.unsplash.com/photo-1594924285859-f6469c824147?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxTcmklMjBMYW5rYSUyMG1hcHxlbnwwfHx8fDE3NjY4MzY5OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Sri Lanka map"
     },
     {
       "id": "sri-lanka-map",
-      "description": "A stylized map of Sri Lanka for the features section background.",
+      "description": "A stylized, detailed tour map of Sri Lanka for the features section background.",
       "imageUrl": "https://storage.googleapis.com/aip-dev-user-uploads/studio/2f232152-4415-46c9-8975-f938f381c19b.png",
       "imageHint": "Sri Lanka tour map"
     },
