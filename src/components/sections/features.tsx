@@ -132,6 +132,10 @@ export function FeaturesSection() {
       
       <Dialog open={isMapModalOpen} onOpenChange={setMapModalOpen}>
         <DialogContent className="max-w-7xl h-[90vh]">
+          <DialogHeader>
+            <DialogTitle className="sr-only">Sri Lanka Map</DialogTitle>
+            <DialogDescription className="sr-only">A larger view of the Sri Lanka map.</DialogDescription>
+          </DialogHeader>
           {mapImage && (
             <Image
               src={mapImage.imageUrl}
