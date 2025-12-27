@@ -28,7 +28,7 @@ export function HeroSection() {
           <h1 className="text-4xl font-extrabold tracking-tight text-foreground md:text-6xl lg:text-7xl font-headline">
             Yaloo: Your AI Travel Companion
           </h1>
-          <p className="mt-6 max-w-2xl mx-auto text-lg text-foreground md:text-xl">
+          <p className="mt-6 max-w-2xl mx-auto text-lg text-primary-foreground md:text-xl">
             Effortless travel planning powered by AI. Discover personalized
             itineraries, find hidden gems, and embark on unforgettable
             journeys.
