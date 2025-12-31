@@ -14,14 +14,14 @@ const YalooLogoIcon = (props: React.SVGProps<SVGSVGElement>) => (
     />
     <path
       d="M8.5 15C9.16667 14.3333 10 13.5 10 12.5C10 11.5 9.16667 10.6667 8.5 10"
-      stroke="white"
+      stroke="#3B82F6"
       strokeWidth="1.5"
       strokeLinecap="round"
       strokeLinejoin="round"
     />
     <path
       d="M15.5 15C14.8333 14.3333 14 13.5 14 12.5C14 11.5 14.8333 10.6667 15.5 10"
-      stroke="white"
+      stroke="#3B82F6"
       strokeWidth="1.5"
       strokeLinecap="round"
       strokeLinejoin="round"
